@@ -14,9 +14,9 @@ public class Table {
 
         int i;
 
-        for(i=1;i<=10;i++){
-            int t = i*n;
-            System.out.println(n + " * " +i+ " = " +t );
+      for (i=1;i<=10;i++){
+          int t = n*i;
+          System.out.println(t);
         }
 
 
