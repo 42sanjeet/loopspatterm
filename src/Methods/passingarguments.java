@@ -22,6 +22,12 @@ public class passingarguments {
 
         fun("sanjeet");
         select(5,10);
+        age("sanjeet",25);
+        age("rahul",24);
 
+    }
+    public static void age(String name, int age){
+        System.out.println("hello my name is " + name );
+        System.out.println("my age is "+ age);
     }
 }
